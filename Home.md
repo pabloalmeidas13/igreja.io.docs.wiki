@@ -23,10 +23,15 @@ O objetivo desse aplicativo é levar para as igrejas pequenas e medias um format
 - Lista de Aniversariantes
 - Avisos para os membros da igreja
 - Area para conteudo de Escola dominical
+- Controle de Presença Escola Dominical
+- Sorteio
 - Historia da Igreja no Brasil e no Mundo
 - Contatos das Igrejas e Responsaveis
 - Gerenciamento de Ata por Texto e Audio
 - Gerenciamento de Reuniões
+- Controle financeiro Cantina
+- Cronograma de Culto
+- Impressão Certificado de Batismo
 
 
 
