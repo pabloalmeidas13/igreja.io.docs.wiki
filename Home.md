@@ -7,6 +7,7 @@ O objetivo desse aplicativo é levar para as igrejas pequenas e medias um format
 # Roadmap
 - Cadastro de membros
 - Cadastro de Cargos
+- Cadastro de Igrejas
 - Agenda das Igrejas
 - Mapa das igrejas proximas a sua localização
 - Carteirinha Virtual
