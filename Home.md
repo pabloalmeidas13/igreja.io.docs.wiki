@@ -1,13 +1,10 @@
 # Igreja.io
-**************************************************************
 
 ## Objetivo
 O objetivo desse aplicativo é levar para as igrejas pequenas e medias um formato novo de gerenciar seus membros, mais moderno, com o conceito Mobile First, entregando algumas ferramentas ulteis no dia a dia da igreja
 
 
 # Roadmap
-**************************************************************
-
 - Cadastro de membros
 - Cadastro de Cargos
 - Agenda das Igrejas
